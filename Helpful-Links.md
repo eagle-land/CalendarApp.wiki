@@ -7,3 +7,7 @@ Lynda.com https://cdn.lynda.com/courses/521231-636355614727698571_338x600_thumb.
 ## Git Flow Cheatsheet
 
 https://jameschambers.co/writing/git-team-workflow-cheatsheet/
+
+## Scrum Guide
+
+https://www.scrumguides.org/docs/scrumguide/v1/scrum-guide-us.pdf
