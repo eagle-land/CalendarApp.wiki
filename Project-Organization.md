@@ -1,6 +1,6 @@
 Our project management organization is as follows:
 ***
-Documentation Location
+Artifact/Documentation Location(s)
 1. Github
    1. Eagleland.io 
       1. Static page 
