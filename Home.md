@@ -4,7 +4,7 @@ Description of Wiki contents
 
 ***
 
-1. Useful Links
+1. Helpful Links
    1. Links found useful for the project/assignments/development/knowledge.
 2. Project Architecture 
    1. Outline of what is being used to build our app.
