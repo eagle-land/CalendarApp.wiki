@@ -16,7 +16,7 @@ Management of project
       1. Project/Group Administrative Documentation
       
       --Code--
-         1. Relevant folder in repository
+         1. Relevant code folder
  
 1. Google Drive
 ***
@@ -28,6 +28,7 @@ Website
 
 ***
 Application
+1. Python
 1. SQLLite
    1. SQLAlchemy
 1. Google Sign-in 
