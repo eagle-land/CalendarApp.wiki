@@ -1,6 +1,6 @@
 Our project management organization is as follows:
 ***
-Management of project
+Documentation Location
 1. Github
    1. Eagleland.io 
       1. Static page 
