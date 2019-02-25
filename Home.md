@@ -1,6 +1,7 @@
 Welcome to the CalendarApp wiki!
 
-Description of Wiki contents
+1. Contents
+   1. Description
 
 ***
 1. Home
@@ -10,4 +11,6 @@ Description of Wiki contents
 3. Project Architecture 
    1. Outline of what is being used to build our app.
 4. Project Document Organization
-   1. Where you can find things within the Github.
+   1. Find out where things are regarding the project documentation.
+
+***
