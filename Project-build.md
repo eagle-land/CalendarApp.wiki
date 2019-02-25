@@ -10,7 +10,7 @@ Management of project
       --Located in kanban board--
       1. Project Backlog
       1. Sprint Backlog
-      1. Sprint task list and assignments for Sprint
+         1. Sprint task list and assignments for Sprint
 
       --Located in Wiki--
       1. Project/Group Administrative Documentation
