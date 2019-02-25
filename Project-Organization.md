@@ -1,4 +1,4 @@
-Our project management organization is ordered following this list
+Our project management organization is as follows:
 ***
 Management of project
 1. Github
