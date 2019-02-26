@@ -5,6 +5,7 @@ Lynda.com https://cdn.lynda.com/courses/521231-636355614727698571_338x600_thumb.
   - Password: Flashline Password
 
 ## Git Flow Cheatsheet
+### USE GIT PULL BEFORE STARTING ANYTHING NEW
 
 https://jameschambers.co/writing/git-team-workflow-cheatsheet/
 
