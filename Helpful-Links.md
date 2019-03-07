@@ -15,4 +15,4 @@ https://www.scrumguides.org/docs/scrumguide/v1/scrum-guide-us.pdf
 
 ## Authentication with Auth0
 
-https://auth0.com/docs/quickstart/webapp/python
+https://developers.google.com/api-client-library/python/auth/web-app
