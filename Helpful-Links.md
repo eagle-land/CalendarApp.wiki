@@ -20,3 +20,7 @@ https://developers.google.com/api-client-library/python/auth/web-app
 ## Calendar API
 
 https://developers.google.com/resources/api-libraries/documentation/calendar/v3/python/latest/index.html
+
+## Getting Started with Google API via Python
+
+https://developers.google.com/calendar/quickstart/python
