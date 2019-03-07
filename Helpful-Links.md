@@ -16,3 +16,7 @@ https://www.scrumguides.org/docs/scrumguide/v1/scrum-guide-us.pdf
 ## Authentication with Auth0
 
 https://developers.google.com/api-client-library/python/auth/web-app
+
+## Calendar API
+
+https://developers.google.com/resources/api-libraries/documentation/calendar/v3/python/latest/index.html
