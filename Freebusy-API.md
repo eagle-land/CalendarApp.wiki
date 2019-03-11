@@ -1,0 +1,1 @@
+Time zone format required by freebusy request body: http://www.timezoneconverter.com/cgi-bin/zonehelp.tzc?cc=US&ccdesc=United%20States
