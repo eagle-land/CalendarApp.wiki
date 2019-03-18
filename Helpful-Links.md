@@ -25,5 +25,5 @@ https://developers.google.com/resources/api-libraries/documentation/calendar/v3/
 
 https://developers.google.com/calendar/quickstart/python
 
-##SqLite tutorial
+## SqLite tutorial
 http://flask.pocoo.org/docs/1.0/tutorial/database/
