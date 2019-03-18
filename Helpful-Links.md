@@ -24,3 +24,6 @@ https://developers.google.com/resources/api-libraries/documentation/calendar/v3/
 ## Getting Started with Google API via Python
 
 https://developers.google.com/calendar/quickstart/python
+
+##SqLite tutorial
+http://flask.pocoo.org/docs/1.0/tutorial/database/
