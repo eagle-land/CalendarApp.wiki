@@ -1,3 +1,4 @@
+1. Product Definition
 1. Product Backlog
    * User Stories
      1. Types 
@@ -7,4 +8,3 @@
 1. Sprint Backlog
    * Tasks
    * Definition of Done for tasks - Developers Determine
-1. 
