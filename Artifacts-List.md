@@ -8,5 +8,6 @@
 1. Sprint Backlog
    * Tasks
    * Definition of Done for tasks - Developers Determine
-1.Burndown Chart
+1. Burndown Chart
+
 [burndown chart](https://imgur.com/TaFB1cJ)
