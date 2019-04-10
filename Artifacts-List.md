@@ -9,4 +9,3 @@
    * Tasks
    * Definition of Done for tasks - Developers Determine
 1.Burndown Chart
-![img for burndown chart](https://imgur.com/TaFB1cJ)
