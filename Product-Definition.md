@@ -1,1 +1,0 @@
-Implement a Web Application using the chosen framework(s) and technologies to get available dates/times from Google Calendars and helping people set the chosen meeting times on the persons calendars. 
