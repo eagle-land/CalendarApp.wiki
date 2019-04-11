@@ -14,9 +14,8 @@ Website
 ***
 Application
 1. Python
-1. SQLLite
-   1. SQLAlchemy
-1. Google Sign-in 
+1. mySQL
+1. Auth0 
 1. Google Calendar API 
 ***
 
